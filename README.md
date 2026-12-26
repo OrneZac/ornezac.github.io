@@ -1,2 +1,2 @@
-# ornellazaccardo.github.io
+# ornezac.github.io
 Ornella Zaccardo - Mi Universo - Portfolio
