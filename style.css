@@ -1,0 +1,147 @@
+:root{color-scheme:dark;--bg:#000;--fg:#fff;--muted:#aaa;--line:#363636;font-family:Arial,Helvetica,sans-serif;scroll-behavior:smooth}*{box-sizing:border-box}body{margin:0;background:#000;color:#fff;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;isolation:isolate}a{color:inherit;text-decoration:none}button,input{font:inherit}a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid white;outline-offset:5px}#stars{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}.atmosphere{display:none}.topbar{display:flex;min-height:81px;align-items:center;justify-content:space-between;gap:24px;padding:0 5.5%;border-bottom:1px solid #252525;background:#000b}.brand{display:flex;align-items:center;gap:13px}.monogram{width:45px;height:45px;display:grid;place-items:center;position:relative;letter-spacing:-7px;padding-right:6px;font-size:27px;font-family:Georgia,serif;font-weight:400;border:1px solid #eee;border-radius:50%}.monogram span{display:inline}.brand-text{font-size:12px;letter-spacing:3px;line-height:1.5;font-weight:500}nav{display:flex;gap:33px;font-size:14px;color:#b0b0b0}nav a{padding:30px 0;position:relative}nav a.active,nav a:hover{color:white}nav a.active:after{content:"";position:absolute;bottom:20px;left:0;right:0;height:1px;background:#fff}.contact-link{border:1px solid #777;border-radius:100px;padding:10px 18px;font-size:14px}.contact-link:hover{background:white;color:#000}.tiny-star{font-size:12px;margin-left:4px}main{flex:1;display:flex;flex-direction:column;min-width:0}.home-view{flex:1;position:relative;min-height:650px;display:flex;align-items:center;overflow:hidden;padding:50px 6% 108px}.intro{width:35%;position:relative;z-index:2;max-width:455px}.eyebrow{font-size:12px;letter-spacing:3px;color:#bbb;display:flex;align-items:center;gap:10px}.status-light{display:inline-block;background:white;clip-path:polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%);width:12px;height:12px}h1{font-family:Georgia,'Times New Roman',serif;letter-spacing:-.065em;font-weight:400;font-size:clamp(58px,7vw,115px);line-height:.99;margin:21px 0 18px}.intro h1 em{display:block;font-weight:400;letter-spacing:-.075em}.subtitle{max-width:335px;color:#bdbdbd;font-size:19px;line-height:1.65;margin:25px 0 28px}.instruction{font-size:15px;display:flex;align-items:center;gap:12px;color:#f0f0f0}.crosshair{font-size:23px}.galaxy{position:absolute;left:31%;right:1.5%;top:0;bottom:68px}.orbit{position:absolute;left:53%;top:49%;border:1px solid #555;border-radius:50%;transform:translate(-50%,-50%) rotate(-24deg);pointer-events:none}.orbit-a{width:31%;height:24%;border-color:#777}.orbit-b{width:54%;height:38%}.orbit-c{width:78%;height:52%}.orbit-d{width:99%;height:67%;border-color:#383838;border-style:dashed}.sun{position:absolute;top:49%;left:53%;width:65px;aspect-ratio:1;transform:translate(-50%,-50%);display:grid;place-items:center}.sun div{height:49px;width:49px;clip-path:polygon(50% 0,56% 41%,100% 50%,56% 59%,50% 100%,44% 59%,0 50%,44% 41%);background:white}.sun:after{content:"";position:absolute;width:11px;height:11px;background:white;border-radius:50%;box-shadow:0 0 22px #fff8}.sun-label{position:absolute;left:53%;top:calc(49% + 39px);transform:translateX(-50%);letter-spacing:3px;font-size:11px;color:#aaa}.planet-link{position:absolute;transform:translate(-50%,-50%);display:flex;align-items:center;flex-direction:column;gap:10px;min-width:100px;white-space:nowrap;z-index:3;text-align:center}.planet-link:hover{z-index:5}.planet{display:block;aspect-ratio:1;position:relative;background-repeat:no-repeat;background-size:contain;background-position:center;transition:transform .45s ease,filter .35s}.planet .sphere,.planet .ring-back,.planet .ring-front{display:none}.planet-link:hover .planet,.planet-link:focus-visible .planet{transform:scale(1.08);filter:drop-shadow(0 0 10px #ffffff36)}.saturn{top:28%;left:30%}.neptune{top:29%;left:79%}.jupiter{top:76%;left:33%}.earth{top:75%;left:78%}.saturn-sphere{aspect-ratio:600/420;width:clamp(160px,19vw,265px);background-image:url('art/natural-planets.png')}.neptune-sphere{width:clamp(100px,13.8vw,190px);background-image:url('art/natural-planets.png')}.jupiter-sphere{width:clamp(86px,10.7vw,146px);background-image:url('art/natural-planets.png')}.earth-sphere{width:clamp(100px,12.5vw,170px);background-image:url('art/natural-planets.png')}.planet-label{display:flex;flex-direction:column;gap:5px;background:#000b;padding:4px 10px;border-radius:8px}.planet-name{font-family:Georgia,serif;font-size:26px;font-style:italic}.planet-category{font-size:13px;color:#bcbcbc;letter-spacing:1px}.map-marker{position:absolute;color:#ccc;font-size:19px}.marker-a{left:13%;top:68%}.marker-b{right:10%;top:9%}.bottom-dock{position:absolute;bottom:27px;left:6%;right:6%;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:16px 22px;border:1px solid #353535;border-radius:8px;background:#000d}.dock-label,.dock-count{font-size:11px;letter-spacing:2px;color:#a4a4a4;white-space:nowrap}.destinations{display:flex;gap:28px;justify-content:center;flex-wrap:wrap}.destinations a{display:flex;align-items:center;gap:9px;font-size:14px;color:#ccc}.destinations a:hover{color:#fff}.key{height:8px;width:8px;border-radius:50%;border:1px solid #fff;display:inline-block}.saturn-key{width:12px;transform:rotate(-24deg);border-radius:50%}.neptune-key{background:#fff}.jupiter-key{border-style:dotted}.earth-key{background:#777}footer{padding:17px 5.5%;display:flex;justify-content:space-between;gap:15px;border-top:1px solid #252525;color:#929292;font-size:12px;background:#000b}.detail-view{padding:45px 7% 65px;width:100%;max-width:1450px;margin:0 auto}.detail-view[hidden],.home-view[hidden]{display:none}.back{display:inline-flex;padding:10px 0;font-size:14px;color:#bbb}.back:hover{color:white}.detail-hero{display:grid;grid-template-columns:1fr 40%;gap:40px;align-items:center;border-bottom:1px solid #333;padding:26px 0 40px}.detail-hero h1{font-size:clamp(48px,6vw,91px)}.detail-hero p{font-size:19px;color:#bcbcbc;line-height:1.65;max-width:650px}.planet-stage{height:300px;display:grid;place-items:center}.planet-stage .planet{width:228px}.planet-stage .saturn-sphere{width:315px}.detail-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin-top:27px}.detail-card{padding:26px;border:1px solid #444;border-radius:8px;background:#080808}.detail-card h2{font-family:Georgia,serif;font-size:24px;font-weight:400;margin:0 0 13px}.detail-card p{font-size:16px;color:#bcbcbc;line-height:1.65;margin:0}.explore-next{display:flex;gap:10px;flex-wrap:wrap;margin-top:31px}.explore-next a,.download{display:inline-block;border:1px solid #777;border-radius:100px;padding:11px 17px;font-size:14px;color:#ddd}.explore-next a:hover,.download:hover{background:#fff;color:#000}.contact-box{max-width:790px;padding:28px;border:1px solid #444;border-radius:8px;background:#090909;margin-top:24px}.contact-box p{font-size:16px;color:#bcbcbc;line-height:1.6}.qr-box{display:flex;gap:25px;align-items:center}.qr-box img{background:#fff;max-width:100%;height:auto;border-radius:5px;flex-shrink:0}.form-box h2{font-family:Georgia,serif;font-size:28px;font-weight:400;margin:0 0 8px}.form-box label{display:block;margin:22px 0 8px;font-size:14px;color:#ddd}.input-row{display:flex;gap:10px;align-items:center}.form-box input{background:#080808;color:white;border:1px solid #666;border-radius:5px;padding:12px 13px;flex:1;min-width:0;font-size:16px}.form-box button{background:white;color:black;border:1px solid white;border-radius:5px;padding:12px 18px;cursor:pointer;font-size:15px;font-weight:600;white-space:nowrap}.form-box button:disabled{opacity:.5;cursor:wait}.form-box .form-status{min-height:24px;font-size:14px;margin:10px 0 0;color:#ccc}.form-box[hidden]{display:none}.qr-destination{overflow-wrap:anywhere}.qr-links{display:flex;flex-wrap:wrap;gap:9px}.qr-alt{margin-bottom:0}.contact-box strong{font-size:17px}.detail-hero.qr-hero{grid-template-columns:1fr}.detail-hero.qr-hero p{max-width:700px}
+@media(min-width:1550px){.home-view{min-height:780px}}@media(max-width:950px){.home-view{min-height:690px}.galaxy{left:27%}.planet-name{font-size:23px}.planet-category{font-size:12px}.dock-count{display:none}.destinations{gap:16px}}@media(max-width:650px){.topbar{min-height:65px;padding:0 5%;gap:10px}.monogram{width:37px;height:37px;font-size:22px}.brand-text{font-size:10px;letter-spacing:2px}.brand{gap:8px}nav{display:none}.contact-link{padding:9px 13px;font-size:12px}.home-view{display:block;padding:30px 5% 15px;min-height:0}.intro{width:100%;max-width:none}.eyebrow{font-size:11px;letter-spacing:2px}.intro h1{font-size:clamp(58px,13vw,80px);margin:15px 0 11px}.intro h1 em{display:inline}.subtitle{font-size:16px;margin:14px 0 12px}.instruction{font-size:14px;margin:0}.galaxy{position:relative;left:auto;right:auto;top:auto;bottom:auto;height:450px;margin:0 -2%}.orbit{left:50%;top:47%}.orbit-a{width:40%;height:24%}.orbit-b{width:65%;height:39%}.orbit-c{width:91%;height:52%}.orbit-d{width:109%;height:67%}.sun{width:40px;top:47%;left:50%}.sun div{width:33px;height:33px}.sun-label{left:50%;top:calc(47% + 32px);font-size:9px}.saturn{left:26%;top:23%}.neptune{left:76%;top:28%}.jupiter{left:26%;top:73%}.earth{left:76%;top:74%}.saturn-sphere{width:150px}.neptune-sphere{width:113px}.jupiter-sphere{width:90px}.earth-sphere{width:106px}.planet-name{font-size:22px}.planet-category{font-size:11px;letter-spacing:.5px}.planet-link{gap:4px}.planet-label{gap:2px;padding:4px 6px}.bottom-dock{position:relative;bottom:auto;left:auto;right:auto;display:block;padding:13px 10px;margin-bottom:12px}.dock-label{display:block;text-align:center;margin-bottom:12px}.destinations{gap:12px 17px}.destinations a{font-size:12px}footer{padding:14px 5%;font-size:10px}footer>span:last-child{text-align:right}.detail-view{padding:24px 5% 45px}.detail-hero{grid-template-columns:1fr;gap:0;padding:18px 0}.detail-hero h1{font-size:53px}.detail-hero p{font-size:16px}.planet-stage{grid-row:1;height:200px}.planet-stage .planet{width:165px}.planet-stage .saturn-sphere{width:220px}.detail-grid{grid-template-columns:1fr;gap:11px;margin-top:20px}.detail-card{padding:21px}.contact-box{padding:21px}.qr-box{flex-direction:column;align-items:flex-start}.qr-box img{align-self:center}.input-row{flex-direction:column;align-items:stretch}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+.monogram{display:block;text-align:center;line-height:43px}
+@media(max-width:650px){.monogram{line-height:35px}}
+
+/* Illustrated complementary-color planets; the interface remains monochrome. */
+.planet{
+  background-image:url('art/natural-planets.png');
+  background-size:200% 200%;
+  background-repeat:no-repeat;
+  aspect-ratio:1;
+}
+.saturn-sphere{background-position:left top;width:clamp(165px,19vw,258px)}
+.neptune-sphere{background-position:right top;width:clamp(135px,17vw,222px)}
+.jupiter-sphere{background-position:left bottom;width:clamp(100px,13vw,177px)}
+.earth-sphere{background-position:right bottom;width:clamp(120px,15vw,200px)}
+.planet-link{gap:0}
+.planet-label{margin-top:-5px}
+.planet-stage .planet{width:270px}
+.planet-stage .saturn-sphere{width:330px}
+@media(max-width:950px){
+  .saturn-sphere{width:clamp(152px,21vw,205px)}
+  .neptune-sphere{width:clamp(128px,18vw,182px)}
+}
+@media(max-width:650px){
+  .saturn-sphere{width:158px}
+  .neptune-sphere{width:144px}
+  .jupiter-sphere{width:118px}
+  .earth-sphere{width:134px}
+  .planet-label{margin-top:-3px}
+  .planet-stage .planet{width:210px}
+  .planet-stage .saturn-sphere{width:245px}
+}
+/* The generated artwork is a 3:2 atlas; preserve its original geometry. */
+.planet{aspect-ratio:3/2}
+.saturn-sphere{width:clamp(180px,20.6vw,280px)}
+.neptune-sphere{width:clamp(148px,18.5vw,250px)}
+.jupiter-sphere{width:clamp(116px,14vw,190px)}
+.earth-sphere{width:clamp(132px,16.2vw,220px)}
+.planet-stage .planet{width:340px}
+.planet-stage .saturn-sphere{width:390px}
+@media(max-width:950px){.saturn-sphere{width:clamp(164px,22vw,215px)}.neptune-sphere{width:clamp(145px,20vw,200px)}}
+@media(max-width:650px){.saturn-sphere{width:170px}.neptune-sphere{width:160px}.jupiter-sphere{width:137px}.earth-sphere{width:153px}.planet-stage .planet{width:250px}.planet-stage .saturn-sphere{width:285px}}
+
+/* Living celestial map: fixed planets and individual lunar orbits. */
+.planet-system{position:relative;display:block;flex:none;width:195px;aspect-ratio:1;isolation:isolate}
+.planet-system .planet{position:absolute;left:50%;top:50%;width:116%;max-width:none;aspect-ratio:3/2;transform:translate(-50%,-50%);z-index:2;transition:filter .3s}
+.planet-system.saturn-system{width:262px;}
+.planet-system.neptune-system{width:209px;}
+.planet-system.jupiter-system{width:198px;}
+.planet-system.earth-system{width:184px;}
+.planet-system.saturn-system .planet{width:101%}
+.planet-system.jupiter-system .planet{width:77%;aspect-ratio:1;background-image:url('art/natural-planets.png');background-size:contain;background-position:center}
+.moon-track{position:absolute;left:50%;top:50%;width:var(--diam);aspect-ratio:1;border:1px solid #ffffff1c;border-radius:50%;transform:translate(-50%,-50%) rotate(var(--phase));animation:moonOrbit var(--period) linear infinite;pointer-events:none;z-index:1}
+.moon-dot{position:absolute;left:50%;top:0;width:var(--moon-size);height:var(--moon-size);border-radius:50%;background:#eee;transform:translate(-50%,-50%);box-shadow:0 0 5px #ffffff55;pointer-events:none}
+.planet-link{gap:0}
+.planet-link:hover .planet-system .planet,.planet-link:focus-visible .planet-system .planet{filter:drop-shadow(0 0 12px #ffffff38);transform:translate(-50%,-50%)}
+.planet-label{margin-top:-1px}
+.planet-stage .planet-system{width:285px}
+.planet-stage .saturn-system{width:340px}
+.planet-stage .planet-system .planet{width:116%}
+.planet-stage .saturn-system .planet{width:101%}
+.planet-stage .jupiter-system .planet{width:77%}
+@keyframes moonOrbit{from{transform:translate(-50%,-50%) rotate(var(--phase))}to{transform:translate(-50%,-50%) rotate(calc(var(--phase) + 360deg))}}
+@media(max-width:1000px){.planet-system.saturn-system{width:208px}.planet-system.neptune-system{width:172px}.planet-system.jupiter-system{width:157px}.planet-system.earth-system{width:154px}}
+@media(max-width:650px){.planet-system.saturn-system{width:156px}.planet-system.neptune-system{width:143px}.planet-system.jupiter-system{width:135px}.planet-system.earth-system{width:128px}.planet-stage .planet-system{width:205px}.planet-stage .saturn-system{width:230px}.moon-dot{max-width:5px;max-height:5px}}
+@media(prefers-reduced-motion:reduce){.planet-system .planet,.moon-track{animation:none!important}}
+/* Planets remain fixed; only their moons orbit. */
+.planet-system .planet{animation:none;transform:translate(-50%,-50%)}
+/* Custom pointer: crisp miniature black-and-white rocket, without a glow. */
+@media (hover:hover) and (pointer:fine){
+  html,body,body a,body button,body .planet-link,body .download{cursor:url('art/rocket-mono.svg') 8 5,auto}
+  body input:not([type='button']):not([type='submit']),body textarea{cursor:text}
+}
+/* Recolored northern planets; other artwork, positions and animation are unchanged. */
+.planet-system .saturn-sphere,.planet-system .neptune-sphere{background-image:url('art/natural-planets.png')}
+
+/* Final monochrome chart: keep the interface neutral and the illustrations vivid. */
+.orbit{border-color:#777}
+.orbit-a{border-color:#999}
+.orbit-d{border-color:#555}
+.moon-track{border-color:#ffffff35}
+/* Jupiter has a little more visual presence without crowding the lunar paths. */
+.planet-system.jupiter-system .planet{width:82%}
+.planet-stage .jupiter-system .planet{width:82%}
+/* Keep the correct artwork even before the interactive planet systems initialize. */
+.planet-link > .saturn-sphere,.planet-link > .neptune-sphere{background-image:url('art/natural-planets.png')}
+.planet-link > .jupiter-sphere{background-image:url('art/natural-planets.png');background-size:contain;background-position:center;aspect-ratio:1}
+
+/* Fixed planetary artwork: hover only changes its highlight. */
+.planet-link:hover .planet,.planet-link:focus-visible .planet{transform:none}
+.planet-link:hover .planet-system .planet,.planet-link:focus-visible .planet-system .planet{transform:translate(-50%,-50%)}
+
+/* Natural, heightened planetary colors in the hand-painted 2D atlas. */
+.planet-link > .planet,.planet-system .planet{
+  background-image:url('art/natural-planets.png');
+  background-size:200% 200%;
+  aspect-ratio:3/2;
+}
+.planet-link > .saturn-sphere,.planet-system .saturn-sphere{background-position:left top}
+.planet-link > .neptune-sphere,.planet-system .neptune-sphere{background-position:right top}
+.planet-link > .jupiter-sphere,.planet-system .jupiter-sphere{background-position:left bottom}
+.planet-link > .earth-sphere,.planet-system .earth-sphere{background-position:right bottom}
+.planet-system.jupiter-system .planet,.planet-stage .jupiter-system .planet{
+  background-image:url('art/natural-planets.png');
+  background-size:200% 200%;
+  background-position:left bottom;
+  aspect-ratio:3/2;
+  width:122%;
+}
+
+/* A delicate celestial chart: each planet sits on its own orbital path. */
+.galaxy .orbit{border-color:#ffffff38}
+.galaxy .orbit-a{width:31%;height:24%;border-color:#ffffff65}
+.galaxy .orbit-b{width:54%;height:38%;border-color:#ffffff4d}
+.galaxy .orbit-c{width:78%;height:52%;border-color:#ffffff40}
+.galaxy .orbit-d{width:96%;height:67%;border-color:#ffffff33}
+.galaxy .planet-link{min-width:0;gap:0}
+.galaxy .planet-label{position:absolute;left:50%;top:calc(100% - 7px);transform:translateX(-50%);margin:0;padding:4px 8px;white-space:nowrap}
+.galaxy .planet-name{font-size:23px}
+.galaxy .planet-category{font-size:13px}
+.galaxy .saturn-system{width:208px}
+.galaxy .neptune-system{width:160px}
+.galaxy .jupiter-system{width:175px}
+.galaxy .earth-system{width:126px}
+.moon-track{border-color:#ffffff28}
+.moon-dot{width:calc(var(--moon-size) * .8);height:calc(var(--moon-size) * .8);box-shadow:0 0 4px #ffffff40}
+@media(max-width:1000px){
+  .galaxy .saturn-system{width:166px}
+  .galaxy .neptune-system{width:130px}
+  .galaxy .jupiter-system{width:145px}
+  .galaxy .earth-system{width:102px}
+  .galaxy .planet-name{font-size:21px}
+  .galaxy .planet-category{font-size:12px}
+}
+@media(max-width:650px){
+  .galaxy .orbit-a{width:38%;height:24%}
+  .galaxy .orbit-b{width:62%;height:39%}
+  .galaxy .orbit-c{width:86%;height:52%}
+  .galaxy .orbit-d{width:103%;height:67%}
+  .galaxy .saturn-system{width:119px}
+  .galaxy .neptune-system{width:102px}
+  .galaxy .jupiter-system{width:112px}
+  .galaxy .earth-system{width:83px}
+  .galaxy .planet-name{font-size:20px}
+  .galaxy .planet-category{font-size:11px}
+}

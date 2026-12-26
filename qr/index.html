@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Abriendo destino — Ornella Zaccardo</title><style>body{background:#000;color:#fff;font:16px Arial,sans-serif;display:grid;place-content:center;text-align:center;min-height:95vh}a{color:#fff}</style></head><body>
+<p>Abriendo destino…</p><a id="destination" href="../">Continuar al portfolio</a>
+<script src="destino.js"></script>
+<script>
+try {
+  const target=new URL(window.QR_DESTINATION||"../",location.href);
+  if(!["https:","http:"].includes(target.protocol)||target.username||target.password)throw Error("Destino inválido");
+  const current=new URL(location.href);
+  if(target.origin===current.origin&&target.pathname.replace(/(?:index\.html)?\/?$/,"")===current.pathname.replace(/(?:index\.html)?\/?$/,""))throw Error("Redirección circular");
+  document.getElementById("destination").href=target.href;
+  location.replace(target.href);
+}catch(e){document.querySelector("p").textContent="No se pudo abrir el destino.";}
+</script></body></html>
