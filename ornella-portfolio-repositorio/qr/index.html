@@ -4,7 +4,7 @@
 <script src="destino.js"></script>
 <script>
 try {
-  const target=new URL(window.QR_DESTINATION||"../",location.href);
+  const target=new URL(window.QR_DESTINATION||"ornellazaccardo.github.io",location.href);
   if(!["https:","http:"].includes(target.protocol)||target.username||target.password)throw Error("Destino inválido");
   const current=new URL(location.href);
   if(target.origin===current.origin&&target.pathname.replace(/(?:index\.html)?\/?$/,"")===current.pathname.replace(/(?:index\.html)?\/?$/,""))throw Error("Redirección circular");
