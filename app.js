@@ -57,6 +57,10 @@ if(route==='compartir'){
  return;
 }
 const p=pages[route];
+// Medición de ingresos a cada planeta
+if (typeof gtag === 'function') {
+    gtag('event', 'visita_' + route);
+}
 document.title=p.name+' — Ornella Zaccardo';
 detail.innerHTML='<a class="back" href="#inicio">‹ Volver al universo</a><div class="detail-hero"><div><div class="eyebrow"><span class="status-light"></span> '+p.name.toUpperCase()+' / '+p.category.toUpperCase()+'</div><h1>'+p.title+'</h1><p>'+p.description+'</p></div><div class="planet-stage" aria-hidden="true">'+planetSystem(p.planet)+'</div></div><div class="detail-grid">'+p.cards.map(c=>'<article class="detail-card"><h2>'+c[0]+'</h2><p>'+c[1]+'</p></article>').join('')+'</div><div class="explore-next" aria-label="Explorar otros planetas">'+Object.entries(routes).filter(([k])=>k!==route).map(([k,v])=>'<a href="#'+k+'">'+v+'</a>').join('')+'</div>';
 };
